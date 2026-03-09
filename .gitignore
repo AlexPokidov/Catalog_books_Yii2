@@ -1,0 +1,10 @@
+/vendor/
+/runtime/
+/web/assets/
+/.idea/
+*.iml
+*.swp
+*~
+.DS_Store
+.env
+/web/uploads/
